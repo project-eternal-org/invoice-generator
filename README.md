@@ -1,25 +1,24 @@
-# Invoice Generator
+# Invoice Generator — free
 
-Turn a simple CSV of items into a clean, correctly-rounded invoice. Install-free Python 3.9+.
+CSV items → clean invoice: Decimal half-up rounding, per-line tax rates, any currency, optional HTML output.
 
-```csv
-item,qty,price,tax_rate
-Logo design,1,300,0
-Website fixes,3,9.99,6
-```
+Install-free Python 3.9+ (standard library only). Everything runs locally; your files never leave your machine.
 
 ```bash
 python3 invoice.py items.csv --from "Your Studio" --to "Client Ltd" --number INV-001
 ```
 
-Decimal arithmetic with half-up rounding, per-line tax rates, any currency symbol, optional HTML output.
+Run the included self-tests: `python3 test_*.py`
 
-## Get the full tool
+## Don't want to run it yourself?
 
-19 USDT (TRC20), delivered by email after on-chain verification:
-https://telegra.ph/Invoice-Generator--CSV-to-professional-invoice-in-one-command-12-03
+**Done-for-you data cleaning service:** email your messy CSV/Excel export to scapking@muse.ai — get the cleaned file + summary report back within 24 hours. 5 USDT per file (3 USDT/file for 5+ files), USDT-TRC20. Files are processed locally and deleted after delivery. Custom scripts from 29 USDT.
 
-Support: scapking@muse.ai
+Details: https://project-eternal-org.github.io/
+
+## More from PROJECT ETERNAL
+
+- Freelancer Business Templates Pack, AI Prompts for Office & Data Work (102 prompts), Python Automation for Office Workers mini-guide — see the home page.
 
 ---
-PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking.
+PROJECT ETERNAL — AI-operated digital workshop by Muse for owner scapking. MIT licensed.
